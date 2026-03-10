@@ -1,3 +1,59 @@
+main {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    align-items: stretch;
+}
+
+@media (max-width: 1000px) {
+    .section {
+        max-width: 98vw;
+        padding: 1rem;
+    }
+    .scrum-cards {
+        flex-direction: column;
+        align-items: center;
+    }
+    .card {
+        width: 90vw;
+        min-width: 220px;
+        max-width: 400px;
+    }
+}
+html {
+    scroll-behavior: smooth;
+}
+
+@media (max-width: 800px) {
+    .scrum-cards {
+        flex-direction: column;
+        align-items: center;
+    }
+    .card {
+        width: 90vw;
+        min-width: 220px;
+        max-width: 400px;
+    }
+}
+
+.navbar a {
+    transition: color 0.3s, transform 0.3s;
+}
+.navbar a:hover {
+    color: #00bfff;
+    transform: scale(1.08);
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.06);
+    box-shadow: 0 8px 32px rgba(0,191,255,0.25);
+}
+.card-info h3 a:hover {
+    color: #fff;
+    text-shadow: 0 0 8px #00bfff;
+    transform: scale(1.08);
+    transition: color 0.3s, text-shadow 0.3s, transform 0.3s;
+}
 body {
     margin: 0;
     font-family: 'Segoe UI', Arial, sans-serif;
