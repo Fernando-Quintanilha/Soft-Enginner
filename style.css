@@ -159,3 +159,53 @@ footer {
     margin-top: 3rem;
     letter-spacing: 1px;
 }
+
+.pioneiros-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    align-items: stretch;
+    width: 100%;
+    margin-top: 2rem;
+}
+.pioneiro {
+    width: 100%;
+    background: #223a5a;
+    border-radius: 10px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.2);
+    padding: 1.5rem;
+    text-align: left;
+    font-size: 1.1rem;
+    line-height: 1.7;
+    margin: 0;
+    box-sizing: border-box;
+}
+.pioneiro h3 {
+    color: #00bfff;
+    margin-bottom: 1rem;
+    text-align: left;
+}
+.saiba-mais {
+    display: inline-block;
+    margin-top: 1rem;
+    color: #00bfff;
+    font-weight: bold;
+    text-decoration: underline;
+    transition: color 0.3s, transform 0.3s;
+}
+.saiba-mais:hover {
+    color: #fff;
+    transform: scale(1.08);
+    text-shadow: 0 0 8px #00bfff;
+}
+
+@media (max-width: 1000px) {
+    #pioneiros.section {
+        max-width: 98vw;
+        padding: 1rem;
+    }
+    .pioneiro {
+        padding: 1rem;
+        font-size: 1rem;
+    }
+}
